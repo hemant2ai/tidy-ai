@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tidy-ai"
+version = "0.1.0"
+description = "Clean up messy folders in seconds with deterministic rules, optional Gemini AI classification, dry-run previews, and one-command undo."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+ai = ["google-genai>=3.5.0"]
+
+[project.scripts]
+tidy-ai = "tidy_ai.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

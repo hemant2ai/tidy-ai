@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Environment & local logs
+.env
+.tidy_ai_history.json
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
