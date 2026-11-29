@@ -157,3 +157,10 @@ python -m unittest discover -s tests -v
 ## License
 
 MIT — see [LICENSE](LICENSE).
+---
+
+## Mandatory Disclaimers & Open-Source Limitations
+
+- **Open-Source Public Aggregation Only:** Entries, scores, and resource links are compiled automatically from public documentation, open-source repositories, and third-party vendor pages at sync time.
+- **No Warranty & Subject to Change:** Free-tier limits, API credits, pricing models, benchmarks, and software licenses change frequently without notice. This project is provided **"as-is"** without guarantees of uptime, accuracy, or fitness for a particular purpose.
+- **Verify Terms & Licensing Independently:** Always review each provider's official Terms of Service, privacy policy, and open-source license before production or commercial adoption. Trademarks belong to their respective owners.
